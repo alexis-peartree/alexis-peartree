@@ -23,6 +23,7 @@ Strategic Finance and Business Intelligence professional with expertise in FP&A,
  - Databricks
 
 **Featured Projects**
+
 📊 Power BI Sales Performance Dashboard
 
 More analytics and finance projects coming soon.
