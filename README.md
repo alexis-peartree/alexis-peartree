@@ -28,4 +28,5 @@ Strategic Finance and Business Intelligence professional with expertise in FP&A,
 More analytics and finance projects coming soon.
 
 **Connect With Me**
+
 LinkedIn: linkedin.com/in/alexis-peartree
