@@ -1,16 +1,31 @@
-## Hi there 👋
+## Hi, I'm Alexis Peartree 👋🏾
 
-<!--
-**alexis-peartree/alexis-peartree** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Analytics | Finance | Business Intelligence**
 
-Here are some ideas to get you started:
+Strategic Finance and Business Intelligence professional with expertise in FP&A, business analytics, executive reporting, and Power BI development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Current Focus**
+ - M.S. Business Analytics & Artificial Intelligence
+ - Power BI & Business Intelligence
+ - Databricks & Cloud Analytics
+ - Analytics Leadership
+ - Data Strategy
+
+**Technical Skills**
+ - Power BI
+ - SQL
+ - DAX
+ - Power Query
+ - Python
+ - R
+ - Tableau
+ - Snowflake
+ - Databricks
+
+**Featured Projects**
+📊 Power BI Sales Performance Dashboard
+
+More analytics and finance projects coming soon.
+
+**Connect With Me**
+LinkedIn: linkedin.com/in/alexis-peartree
