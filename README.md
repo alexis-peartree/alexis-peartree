@@ -28,6 +28,8 @@ Strategic Finance and Business Intelligence professional with expertise in FP&A,
 
 💳 R Credit Rating Analysis
 
+⚖️ R Faculty Salary Equity Analysis
+
 More analytics and finance projects coming soon.
 
 **Connect With Me**
