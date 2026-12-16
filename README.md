@@ -25,6 +25,7 @@ Strategic Finance and Business Intelligence professional with expertise in FP&A,
 **Featured Projects**
 
 📊 Power BI Sales Performance Dashboard
+
 💳 R Credit Rating Analysis
 
 More analytics and finance projects coming soon.
