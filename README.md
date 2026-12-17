@@ -32,6 +32,8 @@ Strategic Finance and Business Intelligence professional with expertise in FP&A,
 
 🌳 R Advanced Statistical Modeling & Decision Trees
 
+🔧 R Data Preprocessing & Regression Modeling
+
 More analytics and finance projects coming soon.
 
 **Connect With Me**
