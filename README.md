@@ -34,6 +34,8 @@ Strategic Finance and Business Intelligence professional with expertise in FP&A,
 
 🔧 R Data Preprocessing & Regression Modeling
 
+🧩 R Variable Selection & Multicollinearity
+
 More analytics and finance projects coming soon.
 
 **Connect With Me**
