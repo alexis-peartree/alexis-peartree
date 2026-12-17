@@ -30,6 +30,8 @@ Strategic Finance and Business Intelligence professional with expertise in FP&A,
 
 ⚖️ R Faculty Salary Equity Analysis
 
+🌳 R Advanced Statistical Modeling & Decision Trees
+
 More analytics and finance projects coming soon.
 
 **Connect With Me**
